@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "682565175095",
+    "project_id": "mentalhealthapp-9944f",
+    "storage_bucket": "mentalhealthapp-9944f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682565175095:android:f2438d5946f9fadd96fcb2",
+        "android_client_info": {
+          "package_name": "com.example.frondend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEvUJuqgoQzPGaZ8Mzi4e-x-YfoQG2Jus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

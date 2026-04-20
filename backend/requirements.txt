@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+langdetect
+firebase-admin
+google-generativeai
+sqlalchemy
+psycopg2-binary
+torch
+transformers
+nltk
+numpy

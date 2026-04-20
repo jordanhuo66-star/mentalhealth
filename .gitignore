@@ -1,0 +1,31 @@
+# === Sensitive Files ===
+backend/.env
+backend/serviceAccountKey.json
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+backend/venv/
+backend/.hf_cache/
+backend/logs/
+
+# === Flutter ===
+frondend/build/
+frondend/.dart_tool/
+frondend/.flutter-plugins
+frondend/.flutter-plugins-dependencies
+
+# === IDE ===
+.vscode/
+.idea/
+*.iml
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Agent/Tool dirs ===
+.agent/
+.antigravity/
+brain/
